@@ -861,7 +861,7 @@ pub fn interleave_fields(top: &[u8], bot: &[u8], row_bytes: usize, height: usize
 /// as the macropixel body.
 ///
 /// Bit-identical to the prior per-byte-branch loop — regression
-/// guarded by [`tests::round181_yuy2_left_macropixel_matches_branchy`]
+/// guarded by `tests::round181_yuy2_left_macropixel_matches_branchy`
 /// across full-frame, single-row, and row-1-first-8-bytes ranges.
 pub fn inverse_yuy2_left_macropixel(out: &mut [u8], begin: usize, end: usize) {
     debug_assert!(begin >= 4, "LEFT seed macropixel sits at indices 0..4");
@@ -965,7 +965,7 @@ pub fn inverse_yuy2_left_macropixel(out: &mut [u8], begin: usize, end: usize) {
 /// branching.
 ///
 /// Bit-identical to the prior per-byte-branch loop — regression
-/// guarded by [`tests::round181_yuy2_forward_left_matches_branchy`]
+/// guarded by `tests::round181_yuy2_forward_left_matches_branchy`
 /// across YUY2 raster widths 2 / 4 / 320 / 640 and a height-1
 /// no-tail case.
 pub fn forward_yuy2_left_subtract(src: &[u8], dst: &mut [u8]) {

@@ -937,7 +937,7 @@ pub fn decode_one(table: &HuffTable, window: u32) -> Result<(u8, u8)> {
 /// with length `l1 ≤ 16`, the next codeword's first 16 bits are
 /// `window` bits `l1..l1+16` — all still inside the 32-bit window
 /// (`l1 + 16 ≤ 32`), so `(window << l1) >> 16` indexes `b`'s primary
-/// LUT with exactly the same 16 bits a fresh [`BitReader::peek_window`]
+/// LUT with exactly the same 16 bits a fresh `BitReader::peek_window`
 /// after `consume_bits(l1)` would serve (the low `l1` zero bits shifted
 /// in never reach the used top 16). Returns `(sym_a, sym_b, l1 + l2)`
 /// so the caller advances the reader once per pair — halving the
